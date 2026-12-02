@@ -3,21 +3,17 @@
     <channel>
         <title>Krakozyabra</title>
         <item>
-            <title>0.16.6</title>
-            <pubDate>Thu, 26 Nov 2026 12:56:17 +0000</pubDate>
-            <sparkle:version>150</sparkle:version>
-            <sparkle:shortVersionString>0.16.6</sparkle:shortVersionString>
+            <title>0.16.7</title>
+            <pubDate>Wed, 02 Dec 2026 04:37:55 +0000</pubDate>
+            <sparkle:version>151</sparkle:version>
+            <sparkle:shortVersionString>0.16.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>Что нового</h2>
 <ul>
-<li>Нумерованный список: «1/», набранное в английской раскладке, становится «1.» вместе со следующим русским словом.</li>
-<li>Почтовый адрес, набранный в русской раскладке, исправляется целиком — кавычка вместо «@» тоже: `name&quot;gmail.com` → `name@gmail.com`.</li>
-<li>Если вы стёрли исправление посреди слова и набрали своё — Кракозябра больше не исправляет его снова.</li>
-<li>Кракозябра лучше замечает, как вы исправляете ошибки сами — короткие слова, начало слова, несколько слов сразу — и учится на этом.</li>
-<li>«Когда исправлять» в «Тонкостях» раскрывается по нажатию на всю строку.</li>
+<li>Если посреди русского текста вы переключились на английский ради слова и поставили точку по-русски, вместо «macos/» будет «macos.» — сразу, как нажмёте пробел или Enter. Включается само, когда Кракозябра замечает, что вы уже дважды исправляли такое вручную.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/yuraparkuz/Krakozyabra-app/releases/download/v0.16.6/Krakozyabra-0.16.6.dmg" length="10832530" type="application/octet-stream" sparkle:edSignature="4GsR/AI+hmnrQTxmzOapuDX9pV3KIfhyLkW48ysKhtojg6YQHVQ14YBDEDiA85txNXEtWAABosDwBsTr8DIEAA=="/>
+            <enclosure url="https://github.com/yuraparkuz/Krakozyabra-app/releases/download/v0.16.7/Krakozyabra-0.16.7.dmg" length="10845842" type="application/octet-stream" sparkle:edSignature="eOjFlT3Rw9OnSrsuz3YBTWGZxpvgc0BNtc4EtkdLo/XA7aBsNEMUnZp3VZU9oFXFMW4UcObA00OddRNT2W6fAw=="/>
         </item>
         <item>
             <title>0.1.3</title>
