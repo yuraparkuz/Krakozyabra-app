@@ -3,18 +3,18 @@
     <channel>
         <title>Krakozyabra</title>
         <item>
-            <title>0.16.8</title>
-            <pubDate>Fri, 04 Dec 2026 11:57:05 +0000</pubDate>
-            <sparkle:version>152</sparkle:version>
-            <sparkle:shortVersionString>0.16.8</sparkle:shortVersionString>
+            <title>0.16.9</title>
+            <pubDate>Fri, 04 Dec 2026 17:23:38 +0000</pubDate>
+            <sparkle:version>153</sparkle:version>
+            <sparkle:shortVersionString>0.16.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>Что нового</h2>
 <ul>
-<li>Если на Mac работают два пользователя, Кракозябра во втором сеансе больше не может остановить клики и клавиатуру после обновления: она сама перезапускается новой версией, а пока сеанс в фоне, ничего не перехватывает.</li>
-<li>Нажатия мыши Кракозябра теперь только слушает и никогда не задерживает.</li>
+<li>Pro теперь можно купить прямо из приложения: кнопка «Купить Pro» на вкладке «Итоги» открывает страницу оплаты. После оплаты ключ приходит на почту.</li>
+<li>Если у вас есть код автора, его можно ввести в приветствии или на вкладке «Итоги». Ссылка с кодом от автора открывает Кракозябру сама.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/yuraparkuz/Krakozyabra-app/releases/download/v0.16.8/Krakozyabra-0.16.8.dmg" length="10866834" type="application/octet-stream" sparkle:edSignature="eaX9Vo10m8pJ0JEy4z2+Yr7pdbI74vC0Wm6scvo28tinPTvHPfXZEu0jE2mEwzy7fB0wiEZjMpWQ7mgvY2c/AQ=="/>
+            <enclosure url="https://github.com/yuraparkuz/Krakozyabra-app/releases/download/v0.16.9/Krakozyabra-0.16.9.dmg" length="10972818" type="application/octet-stream" sparkle:edSignature="CkcHG6Uao/eZfsLmxlowP5DXQzUnc2Aqfbfok5YVA7iKMmD7n+IykH0HO62upwKKWO31EgbDceM9sr2I06MZCg=="/>
         </item>
         <item>
             <title>0.1.3</title>
